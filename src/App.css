@@ -1,0 +1,168 @@
+@import "~@ahaui/css/dist/index.min.css";
+
+:root {
+    --colorPrimaryLighter: #e7ecfc;
+    --colorPrimaryLight: #d7defa;
+    --colorPrimary: #375de7;
+    --colorFocusPrimary: #375de733;
+    --colorPrimaryDark: #2c4ab8;
+    --colorPrimaryDarker: #21388b;
+    --colorAccentLighter: #fff1e8;
+    --colorAccentLight: #fbdfcc;
+    --colorAccent: #ed6200;
+    --colorFocusAccent: #ed620033;
+    --colorAccentDark: #d55800;
+    --colorAccentDarker: #a64500;
+    --colorNegativeLighter: #ffd2d8;
+    --colorNegativeLight: #f6bcc3;
+    --colorNegative: #d0021b;
+    --colorFocusNegative: #d0021b33;
+    --colorNegativeDark: #b50016;
+    --colorNegativeDarker: #960012;
+    --colorWarningLighter: #fdf4d0;
+    --colorWarningLight: #fff0b3;
+    --colorWarning100: #ffe380;
+    --colorWarning: #ffc400;
+    --colorFocusWarning: #ffc40033;
+    --colorWarning300: #ffab00;
+    --colorWarningDark: #ff991f;
+    --colorPositiveLighter: #d7f9e7;
+    --colorPositiveLight: #aceccb;
+    --colorPositive: #22a861;
+    --colorFocusPositive: #22a86133;
+    --colorPositiveDark: #019044;
+    --colorPositiveDarker: #017a3a;
+    --colorInformationLighter: #e7ecfc;
+    --colorInformationLight: #d7defa;
+    --colorInformation: #375de7;
+    --colorFocusInformation: #375de733;
+    --colorInformationDark: #2c4ab8;
+    --colorInformationDarker: #21388b;
+    --fontFamily: Roboto, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    --fontRegular: 400;
+    --fontMedium: 500;
+    --fontBold: 700;
+    --radiusExtraLarge: 16px;
+    --radiusLarge: 8px;
+    --radiusMedium: 4px;
+    --radiusSmall: 2px
+}
+
+.u-backgroundMediumPurple {
+    background-color: #602FC8;
+}
+
+.u-justifyContentCenter {
+    justify-content: center !important;
+}
+
+.text-center {
+    text-align: center !important;
+}
+
+.u-paddingVerticalTiny {
+    padding-bottom: 4px !important;
+    padding-top: 4px !important;
+}
+
+.list-toggle-option {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+ol.list-toggle-option::before {
+    content: '';
+    display: block;
+    position: absolute;
+    bottom: 0;
+    width: 70%;
+    left: 15%;
+    border-bottom: 2px solid #172B4D;
+}
+
+.list-toggle-option > li {
+    margin: 0 8px;
+    width: fit-content;
+}
+
+li > .item-content {
+    text-align: center;
+    padding: 0.5rem;
+    border: 2px solid #EBECF0;
+    background: #EBECF0;
+    color: #97A0AF;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+li > .stick {
+    width: 1px;
+    height: 2rem;
+    background-color: #EBECF0;
+    margin-left: auto;
+    margin-right: auto;
+    visibility: hidden;
+}
+
+li > .dot {
+    width: 24px;
+    height: 24px;
+    margin-bottom: -12px;
+    border-radius: 12px;
+    margin-left: auto;
+    margin-right: auto;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    position: relative;
+}
+
+li.active > .dot,
+li.active > .stick {
+    background-color: #172B4D;
+    visibility: visible;
+}
+
+li.active > .item-content {
+    border: 2px solid #172B4D;
+    background-color: white;
+    color: #172B4D;
+    font-weight: 500;
+}
+
+.content {
+    margin-top: -17px;
+}
+
+.TopMenu-item:not(.is-disabled) > span {
+    color: #172B4D;
+}
+
+.TopMenu-item > div.TopMenu-itemAfter {
+    background: #172B4D;
+}
+
+.sb::-webkit-scrollbar {
+    width: 10px;
+}
+
+
+/* Handle */
+.sb::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background: var(--colorFocusPrimary);
+}
+
+/* Handle on hover */
+.sb::-webkit-scrollbar-thumb:hover {
+    background: var(--colorPrimary);
+}
+
+table.noBorder thead th::after {
+    background-color: white;
+}
